@@ -40,4 +40,4 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          VITE_API_URL: https://loanpilot-api.onrender.com
+          VITE_API_URL: https://loanpilot-api-8uge.onrender.com

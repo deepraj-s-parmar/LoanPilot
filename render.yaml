@@ -10,7 +10,7 @@ services:
       - key: PYTHON_VERSION
         value: 3.11.9
       - key: CORS_ORIGINS
-        value: "*"
+        value: https://loanpilot-web.onrender.com
 
   - type: web
     name: loanpilot-web
