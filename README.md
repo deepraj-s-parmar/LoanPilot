@@ -6,6 +6,21 @@ Full-stack machine learning application that estimates loan approval eligibility
 
 ---
 
+## 🚀 Live Demo
+
+### Frontend — Live Application
+[Open LoanPilot – Instant Loan Approval](https://loanpilot-web.onrender.com)  
+React frontend hosted on Render.
+
+### Backend — Live API
+[Open LoanPilot API](https://loanpilot-api-8uge.onrender.com)  
+Flask REST API with machine-learning prediction functionality, hosted on Render.
+
+### GitHub Repository
+[View Source Code on GitHub](https://github.com/deepraj-s-parmar/LoanPilot)
+
+---
+
 ## 1. Project overview
 
 LoanPilot combines a trained scikit-learn / XGBoost stacking ensemble, a Flask REST API, and a modern orange-themed React + TypeScript frontend to deliver real-time loan approval predictions with probability scores, EMI estimates, and rule-based prediction insights.
