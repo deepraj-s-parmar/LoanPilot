@@ -1,0 +1,226 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-light: var(--primary-light);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans:
+    "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --radius: 1rem;
+
+  /* LoanPilot Orange Fintech Palette */
+  --background: #FFF7ED;
+  --foreground: #1E293B;
+
+  --card: #FFFFFF;
+  --card-foreground: #1E293B;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #1E293B;
+
+  --primary: #F97316;
+  --primary-hover: #EA580C;
+  --primary-light: #FB923C;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #FFEDD5;
+  --secondary-foreground: #1E293B;
+
+  --muted: #FDECE0;
+  --muted-foreground: #64748B;
+
+  --accent: #FFEDD5;
+  --accent-foreground: #9A3412;
+
+  /* Semantic status colors preserved */
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+
+  --success: #16A34A;
+  --success-foreground: #FFFFFF;
+
+  --warning: #F59E0B;
+  --warning-foreground: #1E293B;
+
+  --border: #FED7AA;
+  --input: #FFEDD5;
+  --ring: #F97316;
+
+  --chart-1: #F97316;
+  --chart-2: #EA580C;
+  --chart-3: #16A34A;
+  --chart-4: #FB923C;
+  --chart-5: #EF4444;
+
+  --glass-bg: color-mix(in oklab, #FFFFFF 82%, transparent);
+  --glass-border: color-mix(in oklab, #F97316 14%, #FFFFFF 86%);
+  --gradient-hero:
+    radial-gradient(1100px 580px at 8% 0%, rgba(251, 146, 60, 0.28), transparent 60%),
+    radial-gradient(960px 520px at 92% 8%, rgba(249, 115, 22, 0.2), transparent 60%),
+    radial-gradient(900px 540px at 50% 100%, rgba(234, 88, 12, 0.12), transparent 62%);
+  --shadow-elegant: 0 24px 64px -18px rgba(249, 115, 22, 0.22);
+  --shadow-soft: 0 10px 36px -10px rgba(30, 41, 59, 0.08);
+}
+
+.dark {
+  --background: #0F172A;
+  --foreground: #F8FAFC;
+
+  --card: #1E293B;
+  --card-foreground: #F8FAFC;
+
+  --popover: #1E293B;
+  --popover-foreground: #F8FAFC;
+
+  --primary: #F97316;
+  --primary-hover: #EA580C;
+  --primary-light: #FB923C;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #334155;
+  --secondary-foreground: #F8FAFC;
+
+  --muted: #1E293B;
+  --muted-foreground: #94A3B8;
+
+  --accent: rgba(249, 115, 22, 0.16);
+  --accent-foreground: #FDBA74;
+
+  --destructive: #F87171;
+  --destructive-foreground: #FFFFFF;
+
+  --success: #22C55E;
+  --success-foreground: #0F172A;
+
+  --warning: #FBBF24;
+  --warning-foreground: #0F172A;
+
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.12);
+  --ring: #FB923C;
+
+  --glass-bg: color-mix(in oklab, #1E293B 72%, transparent);
+  --glass-border: color-mix(in oklab, #FB923C 18%, rgba(255, 255, 255, 0.08));
+  --gradient-hero:
+    radial-gradient(1100px 580px at 10% 0%, rgba(249, 115, 22, 0.28), transparent 60%),
+    radial-gradient(960px 500px at 90% 10%, rgba(234, 88, 12, 0.22), transparent 60%),
+    radial-gradient(900px 560px at 50% 100%, rgba(251, 146, 60, 0.16), transparent 60%);
+  --shadow-elegant: 0 28px 72px -18px rgba(249, 115, 22, 0.32);
+  --shadow-soft: 0 10px 40px -10px rgba(0, 0, 0, 0.45);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: "ss01", "cv11";
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.011em;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--color-primary) 25%, transparent);
+  }
+}
+
+@utility glass {
+  background: var(--glass-bg);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid var(--glass-border);
+}
+
+@utility text-gradient {
+  background: linear-gradient(
+    110deg,
+    #EA580C 0%,
+    #F97316 52%,
+    #FB923C 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility hero-bg {
+  background-image: var(--gradient-hero);
+}
+
+@utility shadow-elegant {
+  box-shadow: var(--shadow-elegant);
+}
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
